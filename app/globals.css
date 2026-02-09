@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FDFBF7;
+  --walnut: #3D2B1F;
+  --coral: #FF7F50;
+}
+
+@theme inline {
+  /* Brand Colors */
+  --color-cream: var(--cream);
+  --color-walnut: var(--walnut);
+  --color-coral: var(--coral);
+
+  /* Typography - Cafe24 Fonts */
+  --font-headline: 'Cafe24 Ssurround', serif;
+  --font-body: 'Cafe24 Oneprettynight', sans-serif;
+
+  /* Letter Spacing */
+  --tracking-poetic: 0.08em;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--walnut);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
